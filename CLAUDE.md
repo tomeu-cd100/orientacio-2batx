@@ -10,7 +10,7 @@ Disseny: `docs/disseny.md` · Pla: `docs/pla.md`
 
 - `context/fonts.md` — **font única de dades** (dates, notes, requisits), cada clau `## [clau]`
   amb enllaç oficial i data de consulta. La web no pot tenir cap dada que no surti d'aquí.
-- `questionari/questionari.md` — qüestionari previ (Google Form anònim). El penja el **tutor**
+- `questionari/preguntes.json` — qüestionari previ (Google Form anònim); `node questionari/crear_form.mjs [--aplica]` el crea amb l'OAuth del pipeline de Robòtica. Enllaços a `questionari/form.json`. El penja el **tutor**
   al Classroom; no es publica a Classroom des d'aquí.
 - `index.html` + `css/` + `js/` — web estàtica sense dependències.
   - `<section class="bloc" data-bloc="…">` amb `.diapo` (es projecta) i `.detall` (només consulta).

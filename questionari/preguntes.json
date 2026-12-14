@@ -1,0 +1,24 @@
+{
+  "titol": "Orientació 2n Batx — Qüestionari previ",
+  "descripcio": "Aquest qüestionari és anònim: no es recull el teu nom ni el teu correu. Serveix per preparar la xerrada d'orientació i parlar del que més us interessa. Trigaràs uns 5 minuts.",
+  "items": [
+    { "kind": "radio", "titol": "1. Quina modalitat de batxillerat fas?",
+      "opcions": ["Ciències i Tecnologia", "Humanitats i Ciències Socials", "Arts", "General"] },
+    { "kind": "radio", "titol": "2. Què penses fer l'any vinent?",
+      "opcions": ["Un grau universitari", "Un cicle formatiu de grau superior (CFGS)", "Ensenyaments artístics superiors (disseny, música, teatre, dansa…)", "Treballar", "Encara no ho sé", "Una altra cosa"] },
+    { "kind": "radio", "titol": "3. Fins a quin punt tens clara aquesta decisió?",
+      "opcions": ["1 — Gens clara", "2", "3", "4", "5 — Molt clara"] },
+    { "kind": "radio", "titol": "4. Faràs la PAU (selectivitat)?",
+      "opcions": ["Sí", "No", "Encara no ho sé"] },
+    { "kind": "check", "titol": "5. Què saps explicar ja? Marca el que sabries explicar a un company.",
+      "opcions": ["Com es calcula la nota d'accés a la universitat", "Què són les ponderacions de la fase d'admissió", "Què és una nota de tall", "Com es fa la preinscripció a la universitat", "Com s'entra a un CFGS", "Com es passa d'un CFGS a la universitat", "Quines beques hi ha i quan es demanen", "Cap d'aquestes"] },
+    { "kind": "check", "titol": "6. De què t'agradaria que parléssim a la xerrada? Marca'n fins a tres.",
+      "opcions": ["La PAU: com funciona i com es calcula la nota", "Preinscripció a la universitat i notes de tall", "Cicles formatius de grau superior (CFGS)", "Ensenyaments artístics superiors", "Beques", "Eines per buscar estudis"] },
+    { "kind": "radio", "titol": "7. L'any passat vas anar al Saló de l'Ensenyament?",
+      "opcions": ["Sí, i em va ser útil", "Sí, però no em va servir gaire", "No hi vaig anar"] },
+    { "kind": "q", "titol": "8. Què et preocupa més ara mateix del que vindrà després del batxillerat?",
+      "paragraph": false, "required": true },
+    { "kind": "q", "titol": "9. Escriu un dubte concret que vulguis que es respongui a la xerrada.",
+      "desc": "Opcional. Recorda: no escriguis el teu nom ni cap dada personal.", "paragraph": true, "required": false }
+  ]
+}
