@@ -222,7 +222,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .dues > div { padding: 1.2vw 1.5vw .4vw; }
 .presentant .formula p { font-size: 1em; }
 .presentant .linia-temps { columns: 2; column-gap: 5vw; }
-.presentant .linia-temps li { padding-bottom: 1.2vh; }
+.presentant .linia-temps li { padding-bottom: .4vh; line-height: 1.35; }
 .presentant .linia-temps li::before { display: none; }
 .presentant .eines a { padding: 1.2vh 1.5vw; }
 .presentant .diapo.actual.tancament h2 { font-size: 7vw; }
@@ -238,3 +238,14 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .linia-temps .orientativa .quan::after,
 .presentant .mostra-orientativa::before { font-size: .55em; vertical-align: middle; }
 .presentant .nota { font-size: .6em; }
+
+/* Pantalla gran / projector en mode consulta: columna més ampla i títols en una línia */
+@media (min-width: 1100px) {
+  main, .peu { max-width: 64rem; }
+  body:not(.presentant) :is(.diapo > p, .detall, .passos, .consells) { max-width: 46rem; }
+}
+
+/* Títols de les tres targetes en una línia al projector */
+.presentant .diapo.actual .cami h3 { font-size: .95em; white-space: nowrap; }
+.presentant .camins { gap: 1.2vw; }
+.presentant .diapo.actual { padding-left: 5vw; padding-right: 5vw; }
