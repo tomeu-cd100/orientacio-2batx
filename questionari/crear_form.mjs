@@ -44,11 +44,15 @@ const requests = [
 ];
 await lib.ambReintents(() => forms.forms.batchUpdate({ formId, requestBody: { requests } }), 'afegir preguntes');
 
-// Els Forms creats per API neixen sense publicar: cal obrir-los a respostes.
-await lib.ambReintents(() => forms.forms.setPublishSettings({
-  formId,
-  requestBody: { publishSettings: { publishState: { isPublished: true, isAcceptingResponses: true } } }
-}), 'publicar Form');
+// Amb googleapis 144 (pipeline de Robòtica) no existeix setPublishSettings i el
+// Form ja neix publicat i acceptant respostes (comprovat 2026-12-14). Si una versió
+// nova el fa néixer sense publicar, aquest bloc l'obre a respostes.
+if (typeof forms.forms.setPublishSettings === 'function') {
+  await lib.ambReintents(() => forms.forms.setPublishSettings({
+    formId,
+    requestBody: { publishSettings: { publishState: { isPublished: true, isAcceptingResponses: true } } }
+  }), 'publicar Form');
+}
 
 const { data } = await forms.forms.get({ formId });
 const res = {
