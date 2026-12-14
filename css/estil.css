@@ -69,7 +69,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .parades circle { fill: var(--blanc); stroke: var(--tinta); stroke-width: 4; }
 .parades .origen { fill: var(--tinta); }
 .parades .final { stroke-width: 5; }
-.etiquetes text { font: 700 16px var(--text); fill: var(--tinta); }
+.etiquetes text { font: 700 17px var(--text); fill: var(--tinta); }
 .etiquetes .petita { font-size: 13px; font-weight: 400; font-style: italic; fill: var(--tinta-suau); }
 
 .llegenda { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font-size: .95rem; }
@@ -188,7 +188,11 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .diapo.actual h3 { font-size: 1.15em; }
 .presentant .diapo.actual .gran,
 .presentant .diapo.actual .entradeta { font-size: 1.3em; max-width: none; }
-.presentant .portada .mapa { max-width: 62vw; }
+.presentant .portada h1 { margin-bottom: .2em; }
+.presentant .portada .entradeta { margin-bottom: .4em; }
+.presentant .portada .mapa { margin: 1vh 0; }
+.presentant .portada .mapa svg { width: auto; max-width: 70vw; height: 50vh; }
+.presentant .llegenda { font-size: .7em; }
 .presentant .camins .cami,
 .presentant .dues > div { padding: 1.2vw 1.5vw .4vw; }
 .presentant .formula p { font-size: 1em; }
@@ -202,3 +206,10 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
   position: fixed; right: 1.5vw; bottom: 1.5vh; font-size: 1rem; color: var(--tinta-suau);
   font-variant-numeric: tabular-nums;
 }
+
+/* Mides relatives a la lletra gran del projector */
+.presentant .linia-temps li { padding-left: 1.7em; }
+.presentant .linia-temps li::after { width: .8em; height: .8em; border-width: .2em; left: 0; top: .3em; }
+.presentant .linia-temps .orientativa .quan::after,
+.presentant .mostra-orientativa::before { font-size: .55em; vertical-align: middle; }
+.presentant .nota { font-size: .6em; }
