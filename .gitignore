@@ -1,0 +1,5 @@
+respostes/
+*.csv
+*.xlsx
+.superpowers/
+__pycache__/
