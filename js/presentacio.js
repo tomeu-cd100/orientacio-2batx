@@ -67,7 +67,7 @@
     mostra(e.clientX > window.innerWidth / 2 ? i + 1 : i - 1);
   });
 
-  // ?presentar=N obre directament la diapositiva N, sense pantalla completa (per a temes.html).
+  // ?presentar=N obre directament la diapositiva N, sense pantalla completa.
   const inicial = parseInt(new URLSearchParams(location.search).get('presentar'), 10);
   if (inicial > 0) {
     diapos = triaDiapos();
