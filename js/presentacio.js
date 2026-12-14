@@ -67,6 +67,15 @@
     mostra(e.clientX > window.innerWidth / 2 ? i + 1 : i - 1);
   });
 
+  // ?presentar=N obre directament la diapositiva N, sense pantalla completa (per a temes.html).
+  const inicial = parseInt(new URLSearchParams(location.search).get('presentar'), 10);
+  if (inicial > 0) {
+    diapos = triaDiapos();
+    document.body.classList.add('presentant');
+    comptador.hidden = false;
+    mostra(inicial - 1);
+  }
+
   // Si se surt de pantalla completa amb el navegador, es torna al mode consulta.
   document.addEventListener('fullscreenchange', function () {
     if (!document.fullscreenElement && presentant()) acaba();
