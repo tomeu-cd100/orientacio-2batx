@@ -177,7 +177,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .bloc { border: 0; padding: 0; margin: 0; }
 .presentant .diapo { display: none; }
 .presentant .diapo.actual {
-  display: flex; flex-direction: column; justify-content: center;
+  display: flex; flex-direction: column; justify-content: safe center; overflow-y: auto;
   position: fixed; inset: 0; padding: 4vh 7vw; border: 0;
   border-left: 1.4vw solid var(--linia);
   font-size: clamp(1.2rem, 2.4vw, 2.4rem); background: var(--fons);
@@ -200,7 +200,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .linia-temps li { padding-bottom: 1.2vh; }
 .presentant .linia-temps li::before { display: none; }
 .presentant .eines a { padding: 1.2vh 1.5vw; }
-.presentant .tancament h2 { font-size: 7vw; }
+.presentant .diapo.actual.tancament h2 { font-size: 7vw; }
 
 .comptador {
   position: fixed; right: 1.5vw; bottom: 1.5vh; font-size: 1rem; color: var(--tinta-suau);
