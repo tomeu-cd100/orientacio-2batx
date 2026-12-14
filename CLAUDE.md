@@ -25,7 +25,7 @@ Disseny: `docs/disseny.md` · Pla: `docs/pla.md`
 - Mobile-first (360 px) i llegible al projector.
 - RGPD: cap dada d'alumnat al repo. Les respostes del Form es queden al Drive (`respostes/`,
   `*.csv`, `*.xlsx` ignorats).
-- Peu de pàgina: «Pàgina feta amb Claude i guionitzada per l'orientador de batxillerat.» (el verificador en comprova la primera part).
+- Peu de pàgina: «Pàgina feta amb Claude i guionitzada per Tomeu Riera, orientador de Batxillerat.» (el verificador en comprova la primera part).
 - Si una dada del 2027 no està publicada, dir-ho i donar la del 2026 com a orientativa. Mai inventar.
 - Repo públic `tomeu-cd100/orientacio-2batx` → https://tomeu-cd100.github.io/orientacio-2batx/
 - Abans de push: `py -3.11 eines/verifica_web.py --enllacos` en verd.
