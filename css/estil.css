@@ -1,0 +1,204 @@
+/* Després del batxillerat — mapa de metro com a metàfora.
+   Mobile-first; .presentant al <body> = mode projector. */
+:root {
+  --fons: #F4F6F9;
+  --tinta: #1B2A41;
+  --tinta-suau: #4A5A70;
+  --uni: #2E6BD9;
+  --fp: #178A5E;
+  --art: #B8336A;
+  --data: #F2B705;
+  --blanc: #FFFFFF;
+  --text: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --titol: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--fons);
+  color: var(--tinta);
+  font: 1.0625rem/1.55 var(--text);
+}
+
+a { color: var(--uni); text-underline-offset: .15em; }
+:focus-visible { outline: 3px solid var(--data); outline-offset: 2px; border-radius: 2px; }
+
+.salta { position: absolute; left: -999px; }
+.salta:focus { left: 1rem; top: 1rem; background: var(--blanc); padding: .5rem 1rem; z-index: 10; }
+
+h1, h2, h3 { font-family: var(--titol); line-height: 1.1; margin: 0 0 .6em; }
+h1 { font-size: clamp(2.4rem, 9vw, 4.5rem); font-weight: 800; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.6rem, 6vw, 2.4rem); font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 1.2rem; font-weight: 600; }
+p, ul, ol { margin: 0 0 1em; }
+
+main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
+
+/* ---------- Blocs: el color de la línia fa de fil conductor ---------- */
+.bloc { --linia: var(--tinta); }
+.bloc.uni { --linia: var(--uni); }
+.bloc.fp { --linia: var(--fp); }
+.bloc.art { --linia: var(--art); }
+.bloc + .bloc { margin-top: 2.5rem; }
+
+.bloc[data-bloc]:not([data-bloc="nucli"]) {
+  border-left: 6px solid var(--linia);
+  padding-left: 1rem;
+}
+.bloc.tots { border-left-style: dashed; }
+
+.diapo { padding: 1.25rem 0; }
+.diapo + .diapo { border-top: 1px solid #D6DCE5; }
+
+.entradeta { font-size: 1.25rem; color: var(--tinta-suau); max-width: 30ch; }
+.gran { font-size: 1.3rem; }
+.clau { font-weight: 700; border-left: 4px solid var(--data); padding-left: .75rem; }
+
+/* ---------- Mapa de la portada ---------- */
+.mapa { margin: 1.5rem 0 1rem; }
+.mapa svg { width: 100%; height: auto; display: block; overflow: visible; }
+.mapa path { fill: none; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+.l-uni { stroke: var(--uni); }
+.l-fp { stroke: var(--fp); }
+.l-art { stroke: var(--art); }
+.l-passarela { stroke: var(--tinta-suau); stroke-width: 4 !important; stroke-dasharray: 2 9; }
+.parades circle { fill: var(--blanc); stroke: var(--tinta); stroke-width: 4; }
+.parades .origen { fill: var(--tinta); }
+.parades .final { stroke-width: 5; }
+.etiquetes text { font: 700 16px var(--text); fill: var(--tinta); }
+.etiquetes .petita { font-size: 13px; font-weight: 400; font-style: italic; fill: var(--tinta-suau); }
+
+.llegenda { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font-size: .95rem; }
+.llegenda li::before {
+  content: ""; display: inline-block; width: 1.6em; height: .45em; border-radius: 1em;
+  margin-right: .45em; vertical-align: middle; background: currentColor;
+}
+.llegenda .uni::before { background: var(--uni); }
+.llegenda .fp::before { background: var(--fp); }
+.llegenda .art::before { background: var(--art); }
+
+.boto {
+  font: 700 1rem var(--text); color: var(--blanc); background: var(--tinta);
+  border: 0; border-radius: 2rem; padding: .7rem 1.3rem; cursor: pointer;
+}
+.boto:hover { background: var(--uni); }
+
+/* ---------- Índex ---------- */
+.index { background: var(--blanc); border-radius: .5rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+.index h2 { font-size: 1.1rem; }
+.index ul { margin: 0; padding-left: 1.1rem; columns: 2 12rem; }
+.index li { margin-bottom: .3rem; }
+
+/* ---------- Tres camins ---------- */
+.camins { display: grid; gap: .9rem; margin-bottom: 1rem; }
+.cami { background: var(--blanc); padding: 1rem 1rem .25rem; border-top: 8px solid var(--c); border-radius: .25rem; }
+.cami.uni { --c: var(--uni); } .cami.fp { --c: var(--fp); } .cami.art { --c: var(--art); }
+.cami h3 { color: var(--c); }
+
+/* ---------- Línia de temps: una línia de metro amb parades ---------- */
+.linia-temps { list-style: none; padding: 0; margin: 0 0 1rem; position: relative; }
+.linia-temps li {
+  --c: var(--tinta);
+  position: relative; padding: 0 0 1rem 2.2rem; break-inside: avoid;
+}
+.linia-temps li::before {   /* tram de línia */
+  content: ""; position: absolute; left: .55rem; top: .3rem; bottom: -.3rem; width: 6px; background: var(--c);
+}
+.linia-temps li:last-child::before { display: none; }
+.linia-temps li::after {    /* parada */
+  content: ""; position: absolute; left: .2rem; top: .25rem; width: 1rem; height: 1rem;
+  border-radius: 50%; background: var(--blanc); border: 4px solid var(--c);
+}
+.linia-temps .uni { --c: var(--uni); }
+.linia-temps .fp { --c: var(--fp); }
+.linia-temps .art { --c: var(--art); }
+.linia-temps .tots { --c: var(--tinta-suau); }
+.linia-temps .fita::after { background: var(--data); }
+.linia-temps .quan { display: block; font-weight: 700; }
+.linia-temps .orientativa .quan::after, .mostra-orientativa::before {
+  content: "orientativa"; font-weight: 400; font-size: .8rem; font-style: italic;
+  margin-left: .5rem; padding: 0 .4rem; border: 1px dashed var(--tinta-suau); border-radius: .25rem;
+}
+.mostra-orientativa::before { margin-left: 0; }
+.nota { font-size: .95rem; color: var(--tinta-suau); }
+
+/* ---------- Altres peces ---------- */
+.consells { padding-left: 1.4rem; }
+.consells li { margin-bottom: .8rem; }
+.dues { display: grid; gap: 1rem; }
+.dues > div { background: var(--blanc); padding: 1rem 1rem .25rem; border-radius: .25rem; }
+.passos { padding-left: 1.2rem; }
+.passos li { margin-bottom: .6rem; }
+
+.formula { background: var(--tinta); color: var(--blanc); padding: 1rem 1.25rem; border-radius: .25rem; margin-bottom: 1rem; }
+.formula p { margin: .3rem 0; font-size: 1.1rem; }
+.formula .nom { color: var(--data); font-weight: 700; }
+.exemple { border: 2px dashed var(--linia); padding: 1rem 1rem .25rem; border-radius: .25rem; }
+
+.detall { background: var(--blanc); padding: 1rem 1.25rem .25rem; border-radius: .25rem; font-size: 1rem; }
+.detall ul { padding-left: 1.1rem; }
+.detall li { margin-bottom: .5rem; }
+.orientativa-text {
+  font-size: .8rem; font-style: italic; padding: 0 .4rem; margin-right: .3rem;
+  border: 1px dashed var(--tinta-suau); border-radius: .25rem;
+}
+
+.eines { list-style: none; padding: 0; display: grid; gap: .6rem; }
+.eines a {
+  display: block; padding: .9rem 1rem; background: var(--blanc); border-radius: .25rem;
+  font-weight: 700; text-decoration: none; border-left: 6px solid var(--uni);
+}
+.eines a:hover { text-decoration: underline; }
+
+.tancament h2 { font-size: clamp(2.4rem, 10vw, 4rem); }
+
+.peu { max-width: 46rem; margin: 3rem auto 0; padding: 1.5rem 1rem 2.5rem; border-top: 1px solid #D6DCE5; font-size: .9rem; color: var(--tinta-suau); }
+.peu p { margin: 0 0 .3rem; }
+
+@media (min-width: 700px) {
+  .camins { grid-template-columns: repeat(3, 1fr); }
+  .dues { grid-template-columns: 1fr 1fr; }
+  main { padding-top: 2.5rem; }
+}
+
+/* =========================================================
+   MODE PRESENTACIÓ (projector): una .diapo a pantalla completa
+   ========================================================= */
+.presentant { overflow: hidden; background: var(--fons); }
+.presentant .nomes-consulta,
+.presentant .detall,
+.presentant .peu,
+.presentant .salta { display: none; }
+.presentant main { max-width: none; padding: 0; }
+.presentant .bloc { border: 0; padding: 0; margin: 0; }
+.presentant .diapo { display: none; }
+.presentant .diapo.actual {
+  display: flex; flex-direction: column; justify-content: center;
+  position: fixed; inset: 0; padding: 4vh 7vw; border: 0;
+  border-left: 1.4vw solid var(--linia);
+  font-size: clamp(1.2rem, 2.4vw, 2.4rem); background: var(--fons);
+}
+.presentant [data-bloc="nucli"] .diapo.actual { border-left-color: var(--tinta); }
+.presentant .diapo.actual h1 { font-size: 5.5vw; }
+.presentant .diapo.actual h2 { font-size: 3.6vw; }
+.presentant .diapo.actual h3 { font-size: 1.15em; }
+.presentant .diapo.actual .gran,
+.presentant .diapo.actual .entradeta { font-size: 1.3em; max-width: none; }
+.presentant .portada .mapa { max-width: 62vw; }
+.presentant .camins .cami,
+.presentant .dues > div { padding: 1.2vw 1.5vw .4vw; }
+.presentant .formula p { font-size: 1em; }
+.presentant .linia-temps { columns: 2; column-gap: 5vw; }
+.presentant .linia-temps li { padding-bottom: 1.2vh; }
+.presentant .linia-temps li::before { display: none; }
+.presentant .eines a { padding: 1.2vh 1.5vw; }
+.presentant .tancament h2 { font-size: 7vw; }
+
+.comptador {
+  position: fixed; right: 1.5vw; bottom: 1.5vh; font-size: 1rem; color: var(--tinta-suau);
+  font-variant-numeric: tabular-nums;
+}

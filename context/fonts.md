@@ -77,6 +77,7 @@ Fonts: https://accesuniversitat.gencat.cat · https://universitats.gencat.cat/ca
 
 ## [cfgs-acces]
 
+- Un CFGS dura **2 anys** (2.000 hores) i inclou estada a empresa.
 - Amb el **títol de batxillerat** pots accedir directament a qualsevol CFGS, de qualsevol modalitat, sense
   prova.
 - Si hi ha més sol·licituds que places, s'ordenen per **via d'accés**, després per **nota mitjana** (de

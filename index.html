@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Després del batxillerat — Orientació 2n Batx</title>
+<meta name="description" content="Camins, dates i enllaços per decidir què fer després del batxillerat. Curs 2026-27.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+<a class="salta" href="#contingut">Ves al contingut</a>
+
+<main id="contingut">
+
+<!-- ============ NUCLI COMÚ ============ -->
+<section class="bloc" data-bloc="nucli" id="inici" aria-label="Inici">
+  <div class="diapo portada">
+    <h1>Després del batxillerat</h1>
+    <p class="entradeta">Tres camins, unes quantes dates i on trobar-ho tot.</p>
+    <figure class="mapa">
+      <svg viewBox="0 0 480 250" role="img" aria-labelledby="mapa-titol">
+        <title id="mapa-titol">Mapa de camins: des de 2n de Batx surten tres línies. La de la universitat passa per la PAU i la preinscripció fins al grau. La d'FP passa per la preinscripció i el cicle, que porta a la feina o, per una passarel·la, al grau. La dels ensenyaments artístics passa per una prova fins al grau artístic.</title>
+        <path class="l-passarela" d="M290 125 C 330 125, 380 60, 440 45"/>
+        <path class="l-uni" d="M30 125 L 110 45 L 440 45"/>
+        <path class="l-fp" d="M30 125 L 440 125"/>
+        <path class="l-art" d="M30 125 L 110 205 L 440 205"/>
+        <g class="parades">
+          <circle class="origen" cx="30" cy="125" r="11"/>
+          <circle cx="170" cy="45" r="7"/><circle cx="290" cy="45" r="7"/><circle class="final" cx="440" cy="45" r="9"/>
+          <circle cx="170" cy="125" r="7"/><circle cx="290" cy="125" r="7"/><circle class="final" cx="440" cy="125" r="9"/>
+          <circle cx="230" cy="205" r="7"/><circle class="final" cx="440" cy="205" r="9"/>
+        </g>
+        <g class="etiquetes">
+          <text x="30" y="160" text-anchor="middle">2n Batx</text>
+          <text x="170" y="25" text-anchor="middle">PAU</text>
+          <text x="290" y="25" text-anchor="middle">Preinscripció</text>
+          <text x="440" y="25" text-anchor="end">Grau</text>
+          <text x="170" y="152" text-anchor="middle">Preinscripció</text>
+          <text x="290" y="152" text-anchor="middle">Cicle</text>
+          <text x="440" y="152" text-anchor="end">Feina</text>
+          <text x="230" y="235" text-anchor="middle">Prova</text>
+          <text x="440" y="235" text-anchor="end">Grau artístic</text>
+          <text class="petita" x="372" y="98" text-anchor="middle">passarel·la</text>
+        </g>
+      </svg>
+      <figcaption>
+        <ul class="llegenda">
+          <li class="uni">Universitat</li>
+          <li class="fp">Formació Professional (CFGS)</li>
+          <li class="art">Ensenyaments artístics superiors</li>
+        </ul>
+      </figcaption>
+    </figure>
+    <p class="nomes-consulta"><button type="button" class="boto" id="presentar">Presentar a pantalla completa</button></p>
+  </div>
+
+  <nav class="index nomes-consulta" aria-label="Índex">
+    <h2>En aquesta pàgina</h2>
+    <ul>
+      <li><a href="#camins">Els tres camins</a></li>
+      <li><a href="#calendari">Calendari 2027</a></li>
+      <li><a href="#pau">La PAU</a></li>
+      <li><a href="#preinscripcio">Preinscripció i notes de tall</a></li>
+      <li><a href="#cfgs">Cicles de grau superior</a></li>
+      <li><a href="#artistics">Ensenyaments artístics</a></li>
+      <li><a href="#beques">Beques</a></li>
+      <li><a href="#eines">Eines per buscar estudis</a></li>
+    </ul>
+  </nav>
+
+  <div class="diapo" id="camins">
+    <h2>Tres camins, tots bons</h2>
+    <div class="camins">
+      <div class="cami uni">
+        <h3>Universitat</h3>
+        <p>Graus, normalment de 4 anys. Cal aprovar la <strong>PAU</strong> (o tenir un CFGS).</p>
+      </div>
+      <div class="cami fp">
+        <h3>Cicle de grau superior</h3>
+        <p>2 anys, molt pràctic, amb estada a empresa. Amb el batxillerat hi entres <strong>sense prova</strong>.</p>
+      </div>
+      <div class="cami art">
+        <h3>Ensenyaments artístics</h3>
+        <p>Disseny, música, dansa, art dramàtic, conservació. Cal fer una <strong>prova específica</strong>.</p>
+      </div>
+    </div>
+    <p class="clau">Cap camí és un carreró sense sortida: amb un CFGS també pots entrar a la universitat.</p>
+  </div>
+
+  <div class="diapo" id="calendari">
+    <h2>Calendari 2027</h2>
+    <ol class="linia-temps">
+      <li class="uni" data-font="pau-calendari"><span class="quan">9-15 febrer</span> Prematrícula de la PAU a l'institut</li>
+      <li class="art orientativa" data-font="artistics"><span class="quan">Març</span> Inscripció a les proves d'artístics</li>
+      <li class="tots orientativa" data-font="beques"><span class="quan">Abril-maig</span> Sol·licitud de la beca general</li>
+      <li class="uni" data-font="pau-calendari"><span class="quan">13-19 maig</span> Matrícula de la PAU</li>
+      <li class="fp orientativa" data-font="cfgs-preinscripcio"><span class="quan">Finals de maig</span> Preinscripció als CFGS</li>
+      <li class="uni fita" data-font="pau-calendari"><span class="quan">1, 2 i 3 juny</span> Exàmens de la PAU</li>
+      <li class="uni orientativa" data-font="preinscripcio-uni"><span class="quan">Juny</span> Preinscripció a la universitat</li>
+      <li class="uni" data-font="pau-calendari"><span class="quan">6, 7 i 8 juliol</span> PAU extraordinària (nou: abans era al setembre)</li>
+      <li class="uni orientativa" data-font="beques"><span class="quan">Setembre-octubre</span> Beca Equitat (rebaixa de matrícula)</li>
+    </ol>
+    <p class="nota"><span class="mostra-orientativa"></span> Data orientativa: encara no s'ha publicat la del 2027. Es fa servir la del 2026 com a referència.</p>
+  </div>
+
+  <div class="diapo" id="consells">
+    <h2>Tres consells</h2>
+    <ol class="consells">
+      <li><strong>Fes més d'una preinscripció.</strong> La d'FP i la d'universitat són compatibles. Tenir un pla B no és rendir-se.</li>
+      <li><strong>Apunta les dates ara.</strong> La preinscripció d'FP, les proves d'artístics i les beques es fan <em>abans</em> de saber les notes.</li>
+      <li><strong>Tria pel dia a dia, no per la nota de tall.</strong> Mira què faràs cada dia en aquells estudis i en aquella feina.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PAU ============ -->
+<section class="bloc uni" data-bloc="pau" id="pau" aria-labelledby="pau-t">
+  <div class="diapo">
+    <h2 id="pau-t">La PAU té dues fases</h2>
+    <div class="dues">
+      <div data-font="pau-model">
+        <h3>Fase d'accés (obligatòria)</h3>
+        <ul>
+          <li>Català</li>
+          <li>Castellà</li>
+          <li>Llengua estrangera</li>
+          <li>Història <em>o</em> Filosofia</li>
+          <li>Una matèria de la teva modalitat</li>
+        </ul>
+        <p>Fas la mitjana dels 5 exàmens. Necessites un <strong>4</strong> com a mínim.</p>
+      </div>
+      <div data-font="pau-model">
+        <h3>Fase d'admissió (voluntària)</h3>
+        <p>Fins a <strong>3 matèries</strong> de modalitat.</p>
+        <p>Serveix per <strong>pujar la nota</strong> fins a 14 punts.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="diapo">
+    <h2>Com es calcula la nota</h2>
+    <div class="formula" data-font="nota-acces">
+      <p><span class="nom">Nota d'accés</span> = 0,6 × batxillerat + 0,4 × fase d'accés</p>
+      <p><span class="nom">Nota d'admissió</span> = nota d'accés + les 2 millors matèries × 0,1 o 0,2</p>
+    </div>
+    <div class="exemple">
+      <h3>Exemple (inventat)</h3>
+      <p>Mitjana de batxillerat 7,5 i fase d'accés 6,5<br>
+         0,6 × 7,5 + 0,4 × 6,5 = 4,5 + 2,6 = <strong>7,1</strong> de nota d'accés</p>
+      <p>Biologia 8 i Química 7, que per a aquest grau valen 0,2<br>
+         7,1 + 8 × 0,2 + 7 × 0,2 = 7,1 + 1,6 + 1,4 = <strong>10,1</strong> de nota d'admissió</p>
+    </div>
+  </div>
+
+  <div class="detall">
+    <h3>Més detalls</h3>
+    <ul>
+      <li data-font="pau-model">La nota de la fase d'accés no caduca mai. Les matèries de la fase d'admissió valen l'any de la prova i els dos cursos següents.</li>
+      <li data-font="pau-model">Et pots tornar a presentar a la fase d'admissió per pujar nota: compta la millor.</li>
+      <li data-font="ponderacions">El valor de cada matèria (0,1 o 0,2) depèn del grau. Mira la <a href="https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/Ponderacions-2027_v1.pdf">taula de ponderacions 2027</a>.</li>
+      <li>Tota la informació oficial: <a href="https://universitats.gencat.cat/ca/pau/que-qui/">Canal Universitats: què és la PAU</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PREINSCRIPCIÓ ============ -->
+<section class="bloc uni" data-bloc="preinscripcio" id="preinscripcio" aria-labelledby="pre-t">
+  <div class="diapo">
+    <h2 id="pre-t">Preinscripció a la universitat</h2>
+    <ul class="passos" data-font="preinscripcio-uni">
+      <li>Es fa en línia, al juny, al <strong>Portal d'accés a la universitat</strong>.</li>
+      <li>Hi poses els graus <strong>per ordre de preferència</strong>.</li>
+      <li>Les places es reparteixen per preferència i <strong>nota d'admissió</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="diapo">
+    <h2>Què és una nota de tall?</h2>
+    <p class="gran" data-font="notes-tall">És la nota de <strong>l'última persona que va entrar</strong> en un grau l'any passat.</p>
+    <p data-font="notes-tall">No és un mínim oficial: canvia cada any segons quanta gent ho demana. Fes-la servir com a pista, no com a mur.</p>
+  </div>
+
+  <div class="detall">
+    <h3>Més detalls</h3>
+    <ul>
+      <li data-font="preinscripcio-uni"><span class="orientativa-text">Orientatiu</span> El 2026 va ser del 2 al 26 de juny, i hi va haver una segona preinscripció al setembre. El 2027 el calendari pot canviar perquè la PAU extraordinària passa al juliol.</li>
+      <li><a href="https://accesuniversitat.gencat.cat">Portal d'accés a la universitat</a></li>
+      <li><a href="https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/notes-tall/">Notes de tall al Canal Universitats</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CFGS ============ -->
+<section class="bloc fp" data-bloc="cfgs" id="cfgs" aria-labelledby="cfgs-t">
+  <div class="diapo">
+    <h2 id="cfgs-t">Cicles de grau superior</h2>
+    <ul class="passos">
+      <li data-font="cfgs-acces">Amb el batxillerat hi entres <strong>directament</strong>, sense prova, i pots triar un cicle de qualsevol família.</li>
+      <li data-font="cfgs-acces">Si hi ha més gent que places, compta la <strong>nota mitjana del batxillerat</strong>.</li>
+      <li data-font="cfgs-preinscripcio">La preinscripció és a <strong>finals de maig</strong>, abans de la PAU. Si dubtes, fes-la igualment.</li>
+      <li data-font="cfgs-acces">En la <strong>modalitat dual</strong>, una part de la formació es fa en una empresa.</li>
+    </ul>
+  </div>
+
+  <div class="diapo">
+    <h2>Del cicle a la universitat</h2>
+    <ul class="passos" data-font="cfgs-a-uni">
+      <li>Amb el CFGS acabat pots entrar a <strong>qualsevol grau</strong>. No has de fer la fase d'accés.</li>
+      <li>La teva nota d'accés és la <strong>nota mitjana del cicle</strong>.</li>
+      <li>Per pujar-la, pots fer la <strong>fase d'admissió</strong> de la PAU (fins a 14 punts).</li>
+      <li>Si el grau està relacionat amb el cicle, algunes universitats et <strong>convaliden crèdits</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="detall">
+    <h3>Més detalls</h3>
+    <ul>
+      <li data-font="cfgs-preinscripcio"><span class="orientativa-text">Orientatiu</span> El 2026 la preinscripció va ser del 26 de maig a l'1 de juny. És gratuïta i es fa en línia.</li>
+      <li><a href="https://preinscripcio.gencat.cat">Web de preinscripció</a> · <a href="https://tramits.gencat.cat/ca/tramits/tramits-temes/preinscripcio-fp-gs">Tràmit de preinscripció a grau superior</a></li>
+      <li><a href="https://universitats.gencat.cat/ca/preguntes-frequents/perfils-alumnat/">Accés a la universitat des d'un CFGS</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ARTÍSTICS ============ -->
+<section class="bloc art" data-bloc="artistics" id="artistics" aria-labelledby="art-t">
+  <div class="diapo">
+    <h2 id="art-t">Ensenyaments artístics superiors</h2>
+    <p class="gran" data-font="artistics">Disseny, Música, Dansa, Art Dramàtic, Conservació i Restauració. Equivalen a un grau.</p>
+    <ul class="passos" data-font="artistics">
+      <li>Necessites el batxillerat <strong>i aprovar una prova específica</strong> del centre.</li>
+      <li>La inscripció a la prova és al <strong>març</strong>, molt abans que la de la universitat.</li>
+    </ul>
+  </div>
+
+  <div class="detall">
+    <h3>Més detalls</h3>
+    <ul>
+      <li data-font="artistics"><span class="orientativa-text">Orientatiu</span> El 2026 la sol·licitud va ser del 17 al 30 de març. Cada centre publica les bases de la seva prova.</li>
+      <li><a href="https://tramits.gencat.cat/ca/tramits/tramits-temes/9590-artistics-superiors">Proves d'accés a ensenyaments artístics superiors</a></li>
+      <li><a href="https://tramits.gencat.cat/ca/tramits/tramits-temes/preinscripcio-artistics-superiors">Preinscripció a ensenyaments artístics superiors</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BEQUES ============ -->
+<section class="bloc tots" data-bloc="beques" id="beques" aria-labelledby="beq-t">
+  <div class="diapo">
+    <h2 id="beq-t">Beques</h2>
+    <div class="dues">
+      <div data-font="beques">
+        <h3>Beca general</h3>
+        <p>Per a la universitat i també per als CFGS. Es demana a l'<strong>abril-maig</strong>, abans de saber on estudiaràs.</p>
+      </div>
+      <div data-font="beques">
+        <h3>Beca Equitat</h3>
+        <p>Rebaixa el preu de la matrícula a les universitats públiques catalanes. Es demana al <strong>setembre-octubre</strong>.</p>
+      </div>
+    </div>
+    <p class="clau">Si creus que hi pots tenir dret, demana-la. No costa res provar-ho.</p>
+  </div>
+
+  <div class="detall">
+    <h3>Més detalls</h3>
+    <ul>
+      <li data-font="beques"><span class="orientativa-text">Orientatiu</span> El 2026: beca general del 7 d'abril al 18 de maig; Equitat del 15 de setembre al 30 d'octubre.</li>
+      <li><a href="https://tramits.gencat.cat/es/tramits/tramits-temes/Beques-de-caracter-general-del-Ministeri-per-a-estudis-postobligatoris-GRAL">Beca general</a> · <a href="https://tramits.gencat.cat/ca/tramits/tramits-temes/Beques-Equitat-i-acreditacio-del-tram-de-renda-familiar-EQUITAT">Beca Equitat</a> · <a href="https://agaur.gencat.cat/">AGAUR</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EINES ============ -->
+<section class="bloc tots" data-bloc="eines" id="eines" aria-labelledby="ein-t">
+  <div class="diapo">
+    <h2 id="ein-t">On buscar</h2>
+    <ul class="eines" data-font="eines">
+      <li><a href="https://universitats.gencat.cat/ca/estudis-universitaris/cercador-estudis-universitaris/">Cercador de graus a Catalunya</a></li>
+      <li><a href="https://fp.gencat.cat/">Cercador d'estudis d'FP</a></li>
+      <li><a href="https://www.ciencia.gob.es/va/Universidades/QEDU">Què estudiar i on (tot l'Estat)</a></li>
+      <li><a href="https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/notes-tall/">Notes de tall</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TANCAMENT (sempre) ============ -->
+<section class="bloc" data-bloc="nucli" id="dubtes" aria-label="Dubtes">
+  <div class="diapo tancament">
+    <h2>Dubtes?</h2>
+    <p class="gran">Pregunta ara, o més endavant a l'orientador o al teu tutor.</p>
+    <p>Aquesta pàgina es queda aquí: torna-hi quan arribin les dates.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="peu">
+  <p>Pàgina feta amb Claude i guionitzada per l'orientador de batxillerat.</p>
+  <p>Dades consultades a les fonts oficials el desembre del 2026. Comprova sempre les dates a l'enllaç oficial.</p>
+</footer>
+
+<div class="comptador" id="comptador" aria-live="polite" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/presentacio.js"></script>
+</body>
+</html>
