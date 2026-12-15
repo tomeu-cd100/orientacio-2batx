@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 ARREL = Path(__file__).resolve().parent.parent
-BLOCS = ["nucli", "pau", "preinscripcio", "cfgs", "artistics", "beques", "eines"]
+BLOCS = ["nucli", "pau", "preinscripcio", "cfgs", "artistics", "beques", "eines", "frequents"]
 PEU = "Pàgina feta amb Claude"
 CORREUS_PERMESOS = {"noreply@anthropic.com"}
 

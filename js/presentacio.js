@@ -2,7 +2,7 @@
 // en l'ordre del document. Tecla P o botó per començar; ← → / espai / clic per
 // avançar; Esc per sortir. El mode consulta (per defecte) ho mostra tot.
 (function () {
-  const BLOCS_CARTA = ['pau', 'preinscripcio', 'cfgs', 'artistics', 'beques', 'eines'];
+  const BLOCS_CARTA = ['pau', 'preinscripcio', 'cfgs', 'artistics', 'beques', 'eines', 'frequents'];
   const configurats = (typeof BLOCS_ACTIUS !== 'undefined' && Array.isArray(BLOCS_ACTIUS)) ? BLOCS_ACTIUS : [];
   const actius = configurats.filter(function (b) {
     const ok = BLOCS_CARTA.includes(b);

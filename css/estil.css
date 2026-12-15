@@ -171,6 +171,11 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
   border: 1px dashed var(--tinta-suau); border-radius: .25rem;
 }
 
+.preguntes details { border-top: 1px solid var(--vora); }
+.preguntes summary { padding: .75rem 0; font-weight: 700; cursor: pointer; }
+.preguntes details[open] { padding-bottom: .5rem; }
+.preguntes ol { padding-left: 1.3rem; }
+
 .eines { list-style: none; padding: 0; display: grid; gap: .6rem; }
 .eines a {
   display: block; padding: .9rem 1rem; background: var(--superficie); border-radius: .25rem;

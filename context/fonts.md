@@ -46,6 +46,8 @@ Fonts:
   - M1 i M2 són les **dues millors** notes aprovades (≥ 5) de la fase d'admissió.
   - a i b valen **0,1 o 0,2**, segons el grau. Pot arribar fins a **14**.
 - Una matèria només suma si està aprovada i el grau la pondera.
+- La matèria obligatòria de modalitat de la **fase d'accés** també pondera, si té un 5 o més i el grau la
+  pondera (consultat 2026-12-15).
 
 Fonts: https://universitats.gencat.cat/ca/pau/que-qui/ · https://universitats.gencat.cat/ca/preguntes-frequents/perfils-alumnat/
 
@@ -80,12 +82,58 @@ Fonts: https://accesuniversitat.gencat.cat · https://universitats.gencat.cat/ca
 - Un CFGS dura **2 anys** (2.000 hores) i inclou estada a empresa.
 - Amb el **títol de batxillerat** pots accedir directament a qualsevol CFGS, de qualsevol modalitat, sense
   prova.
-- Si hi ha més sol·licituds que places, s'ordenen per **via d'accés**, després per **nota mitjana** (de
-  més alta a més baixa) i després per l'ordre de petició. Amb el batxillerat cal presentar la nota
+- Si hi ha més sol·licituds que places, s'ordenen per **via d'accés**, després per **nota** (de
+  més alta a més baixa; vegeu `[cfgs-nota]`) i després per l'ordre de petició. Amb el batxillerat cal presentar la nota
   mitjana i la modalitat.
 - També hi ha FP en **modalitat dual**: una part de la formació es fa en una empresa.
 
 Font: https://tramits.gencat.cat/ca/tramits/tramits-temes/preinscripcio-fp-gs (i resums de centres del 2026)
+
+## [cfgs-nota]
+
+Consultat: 2026-12-15. Criteris del curs 2026-2027; **els del 2027-2028 encara no s'han publicat**.
+
+- El 80 % de les places són per a la via de batxillerat i tècnic d'FP (meitat i meitat d'entrada), el 15 %
+  per a la prova d'accés i el 5 % per a tècnics superiors. Les que sobren passen a les altres vies.
+- Nota d'accés = nota mitjana del batxillerat. Si la modalitat és **preferent** per a aquell cicle, es
+  **multiplica per 1,7**.
+- Dins d'aquesta via passen al davant els qui han acabat els estudis en els tres darrers cursos.
+
+Fonts: https://preinscripcio.gencat.cat/ca/estudis/fp-grau-superior/informat/criteris-assignacio/ ·
+https://triaeducativa.gencat.cat/ca/batxillerat/prioritat-admissio-fp-gs/ (modalitats preferents)
+
+## [sense-placa-cfgs]
+
+Consultat: 2026-12-15. Dades del 2026, orientatives.
+
+- Una sola sol·licitud, fins a **10 peticions** ordenades (centres, cicles i torns).
+- Dues tandes: **10 i 24 de juliol de 2026**. A la primera es pot confirmar, millorar o renunciar.
+- Qui no té plaça en cap tanda rep una **proposta d'assignació** entre les vacants, si no hi ha renunciat
+  a la sol·licitud.
+- Qui no confirma i no completa la matrícula en el termini perd la plaça.
+
+Fonts: https://preinscripcio.gencat.cat/ca/estudis/fp-grau-superior/informat/criteris-assignacio/ · https://preinscripcio.gencat.cat/ca/estudis/fp-grau-superior/informat/calendari/
+
+## [sense-placa-uni]
+
+Consultat: 2026-12-15. Dades del 2026, orientatives.
+
+- Fins a **8 preferències**. Assignacions de juny: 10 de juliol, 23 de juliol i successives fins al 14
+  d'octubre. Per seguir optant a plaça després de la segona cal el tràmit «Continuar en el procés».
+- Convocatòria de **setembre**: places vacants de la de juny (preinscripció 16 i 17 de setembre de 2026).
+- Cal matricular-se en el termini o es perd la plaça.
+
+Fonts: https://universitats.gencat.cat/ca/preinscripcions/assignacio-places/ · https://universitats.gencat.cat/ca/preinscripcions/calendari/ ·
+https://universitats.gencat.cat/ca/preinscripcions/convocatories/
+
+## [concertats]
+
+Consultat: 2026-12-15.
+
+- La preinscripció assigna les places dels centres **públics i concertats** amb els mateixos criteris.
+  Els privats no concertats en queden fora: cal preguntar al centre.
+
+Font: https://tramits.gencat.cat/ca/tramits/tramits-temes/preinscripcio-fp-gs
 
 ## [cfgs-preinscripcio]
 
@@ -107,6 +155,57 @@ Fonts: https://preinscripcio.gencat.cat · https://tramits.gencat.cat/ca/tramits
   la seva taula.
 
 Font: https://universitats.gencat.cat/ca/preguntes-frequents/perfils-alumnat/
+
+## [dues-vies]
+
+Consultat: 2026-12-15.
+
+- Qui té dos estudis que donen accés a la universitat (PAU i CFGS) pot fer-los constar **tots dos** a la
+  preinscripció: s'assigna la plaça amb el que li sigui **més favorable**.
+- Validesa de les notes de la PAU: vegeu `[pau-model]`.
+
+Font: https://universitats.gencat.cat/ca/preguntes-frequents/acces-universitat/
+
+## [credits]
+
+Consultat: 2026-12-15.
+
+- Un crèdit ECTS equival a **25-30 hores** de docència i treball autònom. Un curs complet acostuma a tenir
+  **60 crèdits**. El preu de la matrícula es calcula per crèdits.
+
+Font: https://universitats.gencat.cat/ca/preguntes-frequents/acces-universitat/
+
+## [proves-acces]
+
+Consultat: 2026-12-15.
+
+- CFGS amb batxillerat: sense prova (`[cfgs-acces]`). Grau: PAU (`[pau-model]`). Artístics: prova
+  específica (`[artistics]`).
+- Graus d'Educació Infantil i d'Educació Primària: a més, **PAP** (prova d'aptitud personal), amb exempcions.
+
+Font: https://universitats.gencat.cat/ca/preguntes-frequents/perfils-alumnat/
+
+## [insercio-fp]
+
+Consultat: 2026-12-15. Estudi d'inserció laboral 2025 (graduats del curs 2023-2024, enquestats 6-9 mesos
+després d'acabar), Departament d'Educació i FP i Consell General de Cambres.
+
+- Inserció dels graduats de grau superior: **64,86 %** (72,15 % en dual). Inclou qui treballa i estudia.
+- Famílies de GS amb més inserció: Fusta, moble i suro (100 %); Transport i manteniment (84,95 %);
+  Indústries alimentàries (75,92 %); Instal·lació i manteniment (75,35 %); Fabricació mecànica (74,25 %).
+
+Font: https://cambrabcn.org/wp-content/uploads/2026/05/20260529_NP_EstudiInsercioFP.pdf
+
+## [mossos]
+
+Consultat: 2026-12-15 (pàgina actualitzada el 08-05-2025; cada convocatòria té les seves bases).
+
+- Requisits: nacionalitat espanyola, 18 anys, títol de **batxiller**, tècnic o superior, aptitud
+  psicofísica, sense antecedents penals, compromís de portar armes i permís B (abans de la formació).
+- Fases: oposició, concurs, formació a l'ISPC (fins a 1.350 hores, retribuïda) i pràctiques (mínim 12
+  mesos, retribuïdes).
+
+Font: https://mossos.gencat.cat/ca/els_mossos_desquadra/nova-convocatoria-acces/
 
 ## [artistics]
 

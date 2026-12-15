@@ -4,6 +4,6 @@ const TEMA = 'fresc';
 
 // Blocs a la carta que es PROJECTEN a la xerrada (el nucli sempre hi és).
 // En mode consulta (mòbil) es veuen tots els blocs igualment.
-// Valors possibles: 'pau', 'preinscripcio', 'cfgs', 'artistics', 'beques', 'eines'
-// Provisional fins a tenir les respostes del qüestionari (gener 2027).
-const BLOCS_ACTIUS = ['pau', 'preinscripcio', 'cfgs'];
+// Valors possibles: 'pau', 'preinscripcio', 'cfgs', 'artistics', 'beques', 'eines', 'frequents'
+// Triats amb les respostes del qüestionari (15-12-2026).
+const BLOCS_ACTIUS = ['pau', 'preinscripcio', 'cfgs', 'beques', 'frequents'];

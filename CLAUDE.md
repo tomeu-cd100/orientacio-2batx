@@ -33,4 +33,5 @@ Disseny: `docs/disseny.md` · Pla: `docs/pla.md`
 ## Al gener
 
 1. Passar l'enllaç del Form al tutor. 2. Resum agregat de respostes (fora del repo).
-3. Editar `BLOCS_ACTIUS` i afegir dubtes freqüents. 4. Verificar i push.
+3. `BLOCS_ACTIUS` i bloc `frequents` fets el 15-12-2026 amb 23 respostes
+(els dubtes hi van reformulats, mai copiats); revisar si n'arriben més i si surten les dates 2027. 4. Verificar i push.
