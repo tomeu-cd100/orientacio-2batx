@@ -84,7 +84,7 @@ Fonts: https://accesuniversitat.gencat.cat · https://universitats.gencat.cat/ca
 ## [cfgs-acces]
 
 - Un CFGS dura **2 anys** (2.000 hores) i inclou estada a empresa.
-- Amb el **títol de batxillerat** pots accedir directament a qualsevol CFGS, de qualsevol modalitat, sense
+- Amb el **títol de batxillerat** pots accedir directament a un CFGS d'FP de qualsevol família (excepcions a `[cfgs-arts]`), sense
   prova.
 - Si hi ha més sol·licituds que places, s'ordenen per **via d'accés**, després per **nota** (de
   més alta a més baixa; vegeu `[cfgs-nota]`) i després per l'ordre de petició. Amb el batxillerat cal presentar la nota
@@ -92,6 +92,18 @@ Fonts: https://accesuniversitat.gencat.cat · https://universitats.gencat.cat/ca
 - També hi ha FP en **modalitat dual**: una part de la formació es fa en una empresa.
 
 Font: https://tramits.gencat.cat/ca/tramits/tramits-temes/preinscripcio-fp-gs (i resums de centres del 2026)
+
+## [cfgs-arts]
+
+Consultat: 2026-12-15.
+
+- CFGS d'**arts plàstiques i disseny**: accés directe amb el batxillerat d'**Arts**, o amb un altre
+  batxillerat si s'han cursat tres matèries de la via d'arts plàstiques. La resta ha de superar la part
+  **específica** de la prova d'accés.
+- Dates 2027 no publicades. Orientatives del 2026: inscripció del **17 al 30 de març**, prova el 21 de maig.
+  La prova no substitueix la preinscripció.
+
+Fonts: https://triaeducativa.gencat.cat/ca/artistics-esportius/apd/ · https://tramits.gencat.cat/ca/tramits/tramits-temes/prova-APD-GS-719
 
 ## [cfgs-nota]
 
@@ -241,6 +253,6 @@ https://www.becaseducacion.gob.es/ · https://agaur.gencat.cat/
 ## [eines]
 
 - Cercador de graus a Catalunya: https://universitats.gencat.cat/ca/estudis-universitaris/cercador-estudis-universitaris/
-- Cercador d'estudis d'FP: https://fp.gencat.cat/
+- Cercador d'estudis d'FP: https://fp.gencat.cat/ca/oferta-fpcat/cercador-oferta-fpcat-365
 - Què estudiar i on (tot l'Estat): https://www.ciencia.gob.es/va/Universidades/QEDU
 - Notes de tall: https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/notes-tall/
