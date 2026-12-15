@@ -54,6 +54,7 @@
       if (e.key === 'p' || e.key === 'P') comenca();
       return;
     }
+    if (e.repeat) { e.preventDefault(); return; }  // tecla mantinguda: no salta diapositives
     if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); mostra(i + 1); }
     else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); mostra(i - 1); }
     else if (e.key === 'Home') mostra(0);
