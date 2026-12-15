@@ -209,19 +209,19 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
   display: flex; flex-direction: column; justify-content: safe center; overflow-y: auto;
   position: fixed; inset: 0; padding: 4vh 7vw; border: 0;
   border-left: 1.4vw solid var(--linia);
-  font-size: clamp(1.2rem, 2.4vw, 2.4rem);
+  font-size: calc(clamp(1.2rem, 2.4vw, 2.4rem) * var(--escala, 1));  /* --escala: js/presentacio.js */
   background: color-mix(in srgb, var(--linia) var(--tint), var(--fons));
 }
 .presentant [data-bloc="nucli"] .diapo.actual { border-left-color: var(--tinta); background: var(--fons); }
-.presentant .diapo.actual h1 { font-size: 5.5vw; }
-.presentant .diapo.actual h2 { font-size: 3.6vw; }
+.presentant .diapo.actual h1 { font-size: 2.3em; }
+.presentant .diapo.actual h2 { font-size: 1.5em; }
 .presentant .diapo.actual h3 { font-size: 1.15em; }
 .presentant .diapo.actual .gran,
 .presentant .diapo.actual .entradeta { font-size: 1.3em; max-width: none; }
 .presentant .portada h1 { margin-bottom: .2em; }
 .presentant .portada .entradeta { margin-bottom: .4em; }
 .presentant .portada .mapa { margin: 1vh 0; }
-.presentant .portada .mapa svg { width: auto; max-width: 70vw; height: 50vh; }
+.presentant .portada .mapa svg { width: auto; max-width: 70vw; height: calc(50vh * var(--escala, 1)); }
 .presentant .llegenda { font-size: .7em; }
 .presentant .camins .cami,
 .presentant .dues > div { padding: 1.2vw 1.5vw .4vw; }
@@ -230,7 +230,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .linia-temps li { padding-bottom: .4vh; line-height: 1.35; }
 .presentant .linia-temps li::before { display: none; }
 .presentant .eines a { padding: 1.2vh 1.5vw; }
-.presentant .diapo.actual.tancament h2 { font-size: 7vw; }
+.presentant .diapo.actual.tancament h2 { font-size: 2.9em; }
 
 .comptador {
   position: fixed; right: 1.5vw; bottom: 1.5vh; font-size: 1rem; color: var(--tinta-suau);
@@ -254,3 +254,16 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
 .presentant .diapo.actual .cami h3 { font-size: .95em; white-space: nowrap; }
 .presentant .camins { gap: 1.2vw; }
 .presentant .diapo.actual { padding-left: 5vw; padding-right: 5vw; }
+
+/* Requadres de detall projectats. Els dubtes: llista de preguntes; en obrir-ne una, s'amaguen les altres. */
+.presentant .detall.diapo.actual { border-radius: 0; }
+.presentant .detall.diapo.actual > h3 { font-size: 1.5em; font-weight: 800; }
+.presentant .detall .orientativa-text { font-size: .7em; }
+.presentant .preguntes summary { padding: .3em 0; }
+.presentant .preguntes:has(details[open]) details:not([open]) { display: none; }
+@media (min-width: 900px) {
+  .presentant .preguntes.diapo.actual:not(:has(details[open])) {
+    display: grid; grid-template-columns: 1fr 1fr; column-gap: 4vw; align-content: safe center;
+  }
+  .presentant .preguntes.diapo.actual > h3 { grid-column: 1 / -1; }
+}

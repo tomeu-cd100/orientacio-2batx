@@ -13,7 +13,7 @@ Disseny: `docs/disseny.md` · Pla: `docs/pla.md`
 - `questionari/preguntes.json` — qüestionari previ (Google Form anònim); `node questionari/crear_form.mjs [--aplica]` el crea amb l'OAuth del pipeline de Robòtica. Enllaços a `questionari/form.json`. El penja el **tutor**
   al Classroom; no es publica a Classroom des d'aquí.
 - `index.html` + `css/` + `js/` — web estàtica sense dependències.
-  - `<section class="bloc" data-bloc="…">` amb `.diapo` (es projecta) i `.detall` (només consulta).
+  - `<section class="bloc" data-bloc="…">` amb `.diapo` i `.detall` (tots dos es projecten; la lletra s'encongeix sola fins que hi cap).
   - `js/config.js` → `BLOCS_ACTIUS`: blocs a la carta que es projecten. El nucli sempre hi és.
     En mode consulta es veuen tots els blocs.
   - Dades concretes dins d'elements amb `data-font="clau"`.
