@@ -250,6 +250,24 @@ Fonts: https://tramits.gencat.cat/es/tramits/tramits-temes/Beques-de-caracter-ge
 https://tramits.gencat.cat/ca/tramits/tramits-temes/Beques-Equitat-i-acreditacio-del-tram-de-renda-familiar-EQUITAT ·
 https://www.becaseducacion.gob.es/ · https://agaur.gencat.cat/
 
+## [preus-uni]
+
+Consultat: 2026-12-15. Curs **2026-2027** (Decret 96/2026, de 16 de juny). **Els del 2027-2028 encara no
+s'han publicat.** Només universitats públiques (UB, UAB, UPC, UPF, UdL, UdG, URV).
+
+- **Preu únic per a tots els graus: 17,69 € per crèdit** (primera matrícula). Ja no hi ha diferència entre
+  lletres i tècniques: els coeficients d'estructura docent van desaparèixer el curs 2025-2026.
+- Curs de 60 crèdits: 60 × 17,69 = **1.061,40 €**.
+- Amb beca Equitat: tram 1, 3,54 €/crèdit (212,40 € el curs); tram 2, 5,31 €/crèdit (318,60 €).
+- Repetir crèdits: 21,85 € (2a matrícula), 47,34 € (3a), 65,55 € (4a).
+- Família nombrosa o monoparental: categoria especial, exempció total; general, 50 %.
+- Despeses a part, exemple de la UB: gestió de l'expedient 69,80 € + serveis de suport 70,00 € +
+  assegurança escolar 1,12 € = 140,92 €.
+- Exemples: Filologia Catalana i Enginyeria Informàtica de la UB (240 crèdits cadascun, 4 cursos).
+
+Fonts: https://universitats.gencat.cat/ca/acces-universitat/sobre-preus-beques/preus-estudis-universitaris/ · https://www.ub.edu/acad/matricula/decret.pdf ·
+https://www.ub.edu/acad/matricula/preus.html · https://web.ub.edu/web/estudis/w/bachelordegree-g1013 · https://mat.ub.edu/grauinformatica/
+
 ## [eines]
 
 - Cercador de graus a Catalunya: https://universitats.gencat.cat/ca/estudis-universitaris/cercador-estudis-universitaris/

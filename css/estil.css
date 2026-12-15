@@ -267,3 +267,11 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.25rem 1rem 0; }
   }
   .presentant .preguntes.diapo.actual > h3 { grid-column: 1 / -1; }
 }
+
+/* Taula de preus */
+.preus { width: 100%; border-collapse: collapse; margin: 0 0 1em; background: var(--superficie); }
+.preus th, .preus td { padding: .5em .6em; text-align: right; border-bottom: 1px solid var(--vora); }
+.preus th:first-child { text-align: left; }
+.preus small { display: block; font-weight: 400; color: var(--tinta-suau); }
+@media (max-width: 600px) { .preus { font-size: .85rem; } .preus th, .preus td { padding: .45em .3em; } }
+.presentant .preus { font-size: 1em; }
