@@ -64,6 +64,10 @@ https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/P
 - La nota de tall és la nota d'admissió de **l'última persona que va entrar** en un grau l'any anterior.
   No és un mínim oficial: canvia cada any segons la demanda.
 - Es consulten al Canal Universitats.
+- Notes del **2026** (consultat 2026-12-15): set assignacions, de la 1a (10-07-2026) a la 7a i última
+  (14-10-2026). En alguns graus la nota baixa; p. ex., el codi 41036 (UPF) passa de 7,160 a 5,662.
+  PDF: https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/notes-de-tall/Notes-tall-1a-assignacio_juny_2026.pdf ·
+  https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/notes-de-tall/Notes-tall-7a-assignacio_juny_2026.pdf
 
 Font: https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/notes-tall/
 
